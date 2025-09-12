@@ -14,4 +14,4 @@ My primary research focus lies in the field of sequence generation tasks, includ
 2. [Machine translation system with enhanced translation memory](https://gitee.com/omitze/enhanced_translation_system.git) - An open source project focused on improving the quality of machine translation, optimizes translation efficiency and accuracy by integrating translation memory technology, and is suitable for content conversion needs in a bilingual resource-scarce environment.
 
 ## Publications
-1.[Enhancing Neural Machine Translation Through Target Language Data: A kNN-LM Approach for Domain Adaptation](https://aclanthology.org/2025.acl-long.496/) - Our approach generates a probability distribution over these sentences during decoding, and this distribution is then interpolated with the NMT model’s distribution. 
+1.[Enhancing Neural Machine Translation Through Target Language Data: A kNN-LM Approach for Domain Adaptation](https://aclanthology.org/2025.acl-long.496/) ACL2025. Abudurexiti Reheman, Hongyu Liu, Junhao Ruan, Abudukeyumu Abudula, Yingfeng Luo, Tong Xiao, JingBo Zhu
