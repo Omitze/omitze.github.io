@@ -15,3 +15,5 @@ My primary research focus lies in the field of sequence generation tasks, includ
 
 ## Publications
 1.[Enhancing Neural Machine Translation Through Target Language Data: A kNN-LM Approach for Domain Adaptation](https://aclanthology.org/2025.acl-long.496/) ACL2025. Abudurexiti Reheman, Hongyu Liu, Junhao Ruan, Abudukeyumu Abudula, Yingfeng Luo, Tong Xiao, JingBo Zhu
+
+2.[Pseudo-kNN-MT: Enhancing domain adaptability of neural machine translation via target language data](https://www.sciencedirect.com/science/article/pii/S0950705125015527) Knowledge-Based Systems Abudurexiti Reheman, Yingfeng Luo, Junhao Ruan, Hongyu Liu, Tong Xiao, Jingbo Zhu
